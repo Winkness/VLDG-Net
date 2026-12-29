@@ -1,9 +1,0 @@
-torch==2.7.1
-numpy==2.2.6
-scipy==1.15.3
-h5py==3.16.0
-Pillow==12.1.1
-regex==2026.4.4
-matplotlib==3.10.8
-scikit-learn==1.5.2
-threadpoolctl==3.6.0
